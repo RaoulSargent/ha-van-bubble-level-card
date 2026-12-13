@@ -1,0 +1,12 @@
+type: custom:ha-van-bubble-level-card
+title: Van Bubble Level
+pitch_entity: sensor.ha_van_level_and_motion_van_pitch
+roll_entity: sensor.ha_van_level_and_motion_van_roll
+level_status_entity: sensor.ha_van_level_and_motion_van_level_status
+pitch_tolerance_entity: number.ha_van_level_and_motion_pitch_level_tolerance
+roll_tolerance_entity: number.ha_van_level_and_motion_roll_level_tolerance
+scale_degrees: 5
+show_values: true
+show_status: true
+invert_pitch: false
+invert_roll: false

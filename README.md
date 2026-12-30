@@ -93,6 +93,6 @@ The illustration is a visual aid, not a replacement for confirming that the vehi
 
 Please use the GitHub Issues tab to report bugs or request improvements. Include your Home Assistant version, card version, relevant entity IDs (without secrets), and browser console errors where possible.
 
-## License
+## Licence
 
-MIT. See [LICENSE](LICENSE).
+This project is licensed under the [MIT License](LICENSE).

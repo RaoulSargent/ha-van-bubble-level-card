@@ -82,6 +82,13 @@ invert_roll: false
 
 The illustration is a visual aid, not a replacement for confirming that the vehicle is safely supported and stable before use.
 
+## Related projects
+
+- [HA Van Level and Motion app](https://github.com/RaoulSargent/ha-van-level-and-motion)
+- [HA Van Security Card](https://github.com/RaoulSargent/ha-van-security-card)
+- [HA Van Level & Ramp Helper](https://github.com/RaoulSargent/ha-van-level-card)
+- [HA Van Tilt Card](https://github.com/RaoulSargent/ha-van-tilt-card)
+
 ## Development and issues
 
 Please use the GitHub Issues tab to report bugs or request improvements. Include your Home Assistant version, card version, relevant entity IDs (without secrets), and browser console errors where possible.
